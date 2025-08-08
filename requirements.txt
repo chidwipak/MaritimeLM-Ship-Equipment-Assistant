@@ -1,0 +1,39 @@
+# MaritimeLM Dependencies
+# Python 3.8+ required
+
+# Core ML/DL Framework
+torch>=2.0.0
+torchvision>=0.15.0
+
+# HuggingFace Ecosystem
+transformers==4.55.4
+accelerate>=1.0.0
+datasets>=3.0.0
+safetensors>=0.4.0
+tokenizers>=0.21.0
+huggingface_hub>=0.20.0
+
+# LoRA/PEFT
+peft>=0.10.0
+
+# Training Optimization
+trl==0.22.2
+unsloth>=2025.0.0
+bitsandbytes>=0.42.0
+
+# PDF Processing
+PyMuPDF>=1.23.0
+
+# Tokenization
+tiktoken>=0.5.0
+sentencepiece>=0.1.99
+
+# Utilities
+tqdm>=4.66.0
+numpy>=1.24.0
+protobuf>=4.0.0
+
+# Optional: For development
+# pytest>=7.0.0
+# black>=23.0.0
+# flake8>=6.0.0
